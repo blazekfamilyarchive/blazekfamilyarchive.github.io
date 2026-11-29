@@ -14,6 +14,7 @@
 <style>
 :root{color-scheme:light;--ink:#34483b;--muted:#52665a;--paper:#f7f4ec;--card:#fffcf6;--line:#d8ddcf;--green:#365745;--gold:#a87937}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,serif}main{max-width:900px;margin:auto;padding:38px 20px 24px}header{text-align:center;padding:18px 6px 30px;border-bottom:1px solid var(--line)}.logo{height:86px;width:86px;object-fit:contain;display:block;margin:0 auto 18px}h1{font-size:clamp(2rem,6.5vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.035em;font-weight:normal}.eyebrow{font:600 .72rem/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.19em;color:var(--muted);margin:0 0 10px}.tagline{font-size:clamp(1rem,3vw,1.22rem);line-height:1.65;margin:0 auto;max-width:640px;color:var(--muted)}.intro{max-width:690px;margin:28px auto;text-align:center}h2{font-size:1.65rem;line-height:1.25;font-weight:normal;margin:0 0 12px}p{margin:0 0 14px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}section.panel{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:24px;display:flex;flex-direction:column;align-items:flex-start}.holiday{grid-column:1/-1;border-top:3px solid var(--gold)!important}.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 19px;border-radius:7px;background:var(--green);color:white;font:600 .94rem/1.35 system-ui,sans-serif;text-decoration:none;border:1px solid var(--green);margin-top:auto}.button.secondary{background:transparent;color:var(--green)}a{color:var(--green);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.small{font-size:.92rem;color:var(--muted)}.contact{overflow-wrap:anywhere;margin-top:13px;margin-bottom:0}footer{margin-top:30px;padding:20px 8px;text-align:center;border-top:1px solid var(--line);font-size:.92rem;color:var(--muted)}.privacy{margin:24px auto 0;text-align:center;max-width:700px}@media(max-width:620px){main{padding:22px 16px}.cards{grid-template-columns:1fr}.holiday{grid-column:auto}section.panel{padding:21px}header{padding-top:10px}.button{width:100%}}
+.holiday-lights{display:flex;justify-content:center;gap:clamp(10px,3vw,22px);margin:0 auto 18px;padding-top:4px;border-top:1px solid var(--green);width:max-content;max-width:100%}.holiday-lights span{width:9px;height:13px;border-radius:40% 40% 55% 55%;background:#a93e40}.holiday-lights span:nth-child(3n+2){background:#b78430}.holiday-lights span:nth-child(3n){background:#3c725d}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:auto}.actions .button{margin-top:0}.access-note{margin-top:13px}
 </style>
 </head>
 <body>
@@ -22,16 +23,16 @@
 <img class="logo" src="https://blazek-heirloom-atlas.lovable.app/favicon.png" alt="Blazek Living Family Archive tree logo" width="86" height="86" onerror="this.hidden=true;this.style.display='none'">
 <p class="eyebrow">A living family archive</p>
 <h1>Blazek Living Family Archive</h1>
+<div class="holiday-lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
 <p class="tagline">Remembering our past. Celebrating our present. Preserving our future.</p>
 </header>
 <section class="intro" aria-labelledby="purpose">
 <h2 id="purpose">Discover Our Family Archive</h2>
 <p>Our archive is a place to preserve the photographs, stories, recordings and memories of the Blazek family — those we remember and those living today.</p>
-<p>At its heart, this archive is a gift to the younger generations of our family, so they can know the people, places and stories that helped shape their lives. Every memory matters, from a favorite family recipe to a story that might otherwise be forgotten.</p>
+<p>This archive began with Nick and his daughter Adeline, so she could get to know her dad through the people, photographs and stories that shaped his life. It has grown into a place for our family to share memories across generations.</p>
 </section>
 <div class="cards">
 <section class="panel holiday" aria-labelledby="holiday">
-<p class="eyebrow">November–December · A seasonal invitation</p>
 <h2 id="holiday">Share your holiday memories</h2>
 <p>This holiday season we’re gathering memories of Thanksgiving, Christmas and other family celebrations — recipes, photographs, traditions and stories, from years past and today. Share a favorite dish, a special gathering or a new memory.</p>
 <p>You can attach photographs directly to your email. Original photographs are especially welcome, and you don’t need an archive account to contribute.</p>
@@ -39,14 +40,16 @@
 </section>
 <section class="panel" aria-labelledby="share">
 <h2 id="share">Share a Family Memory</h2>
-<p>Send us a story, a photograph, a correction or a memory. Include the approximate year, people and location if you know them. A little detail is a wonderful place to start.</p>
-<p class="small">Contributions are reviewed before being added. Please tell us how you would like to be credited and if you would prefer your contribution to remain private.</p>
-<a class="button secondary" href="mailto:blazeklivingfamilyarchive@gmail.com?subject=A%20family%20memory&amp;body=Approximate%20year%3A%0D%0APeople%20in%20the%20memory%3A%0D%0ALocation%3A%0D%0A%0D%0AThe%20memory%3A%0D%0A%0D%0AYour%20name%20(and%20how%20you%20would%20like%20to%20be%20credited)%3A%0D%0AWho%20may%20see%20this%20contribution%20(optional)%3A%0D%0A">Email a memory</a>
+<p>If you knew someone in the archive or can help identify a person, place or event, we’d love to hear from you. Anyone with a relevant memory can contribute.</p>
+<p class="small">When you share a photo or memory, you can choose who may see it after we review it. The form also asks how you’d like to be credited.</p>
+<div class="actions"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfwgRi2M0pnmgyIz91L0I8007nEUMlRk_bG-DUW1nx2lOS4Vw/viewform">Open the contribution form</a>
+<a class="button secondary" href="mailto:blazeklivingfamilyarchive@gmail.com?subject=A%20family%20memory&amp;body=Approximate%20year%3A%0D%0APeople%20in%20the%20memory%3A%0D%0ALocation%3A%0D%0A%0D%0AThe%20memory%3A%0D%0A%0D%0AYour%20name%20(and%20how%20you%20would%20like%20to%20be%20credited)%3A%0D%0AWho%20may%20see%20this%20contribution%20(optional)%3A%0D%0A">Email a memory</a></div>
 </section>
 <section class="panel" aria-labelledby="signin">
 <h2 id="signin">Family Member Sign In</h2>
-<p>Approved family members can access the private archive using Google or a one-time login link sent by email.</p>
-<p class="small">Need access? <a href="mailto:blazeklivingfamilyarchive@gmail.com?subject=Archive%20access%20request">Request access by email.</a></p>
+<p>Family members and invited friends can request access to the private archive. If you’re unsure whether that includes you, tell us how you’re connected. We’d love to hear from you.</p>
+<p class="small access-note">If you’d like your child to explore the archive, we’ll work with you to decide what they can see and how they sign in.</p>
+<p class="small"><a href="mailto:blazeklivingfamilyarchive@gmail.com?subject=Archive%20access%20request">Request to join by email</a></p>
 <a class="button" href="https://blazek-heirloom-atlas.lovable.app/auth">Sign in to the family archive</a>
 </section>
 </div>
